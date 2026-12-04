@@ -1,0 +1,224 @@
+
+                                Norm of      First-order 
+ Iteration        f(x)          step          optimality   CG-iterations
+     0            18.3976                          17.6                
+     1          0.0429976         1.4871         0.0545           1
+     2          0.0414754      0.0540214        0.00146           1
+     3          0.0414752    0.000123376       4.52e-06           1
+
+Local minimum possible.
+
+fminunc stopped because the final change in function value relative to 
+its initial value is less than the value of the function tolerance.
+
+<stopping criteria details>
+>> diary
+>> diary('Assignment1_CommandWindow.txt')
+>> disp('Diary is now recording.')
+Diary is now recording.
+>> 
+>> theta_GD0 = zeros(3,1);
+
+[theta_GD, J_GD] = Nonlinear_GradientDescent2( ...
+    x_au, y, theta_GD0, 0.05, 1000);
+>> 
+>> theta_GD
+
+theta_GD =
+
+   -0.0006
+    0.9998
+    1.1000
+
+>> J_GD(end)
+
+ans =
+
+    0.0415
+
+>> ans =
+ ans =
+      ↑
+Error: Unexpected end of line. Check for missing or extra characters.
+
+
+
+>> % =========================================================
+% NONLINEAR GD - ITERATION INVESTIGATION
+% =========================================================
+
+theta_true = [0; 1; 1.1];
+alpha_fixed = 0.05;
+
+num_iter_values = [100 250 500 1000 2000];
+
+theta_num_iter = zeros(3,length(num_iter_values));
+J_num_iter = zeros(1,length(num_iter_values));
+
+for k = 1:length(num_iter_values)
+
+    theta_start = zeros(3,1);
+
+    [theta_temp, J_temp] = Nonlinear_GradientDescent2( ...
+        x_au, y, theta_start, alpha_fixed, num_iter_values(k));
+
+    theta_num_iter(:,k) = theta_temp;
+    J_num_iter(k) = J_temp(end);
+
+end
+
+disp(' ')
+disp('NONLINEAR GD - NUM_ITER INVESTIGATION')
+disp(' ')
+disp('num_iter       J_final        theta0        theta1        theta2')
+
+for k = 1:length(num_iter_values)
+    fprintf('%6d     %10.6f    %10.6f    %10.6f    %10.6f\n', ...
+        num_iter_values(k), ...
+        J_num_iter(k), ...
+        theta_num_iter(1,k), ...
+        theta_num_iter(2,k), ...
+        theta_num_iter(3,k));
+end
+ 
+NONLINEAR GD - NUM_ITER INVESTIGATION
+ 
+num_iter       J_final        theta0        theta1        theta2
+   100       0.041475     -0.000562      0.999815      1.099989
+   250       0.041475     -0.000582      0.999815      1.099989
+   500       0.041475     -0.000582      0.999815      1.099989
+  1000       0.041475     -0.000582      0.999815      1.099989
+  2000       0.041475     -0.000582      0.999815      1.099989
+>> 
+>> % =========================================================
+% NONLINEAR GD - ALPHA INVESTIGATION
+% =========================================================
+
+num_iter_fixed = 1000;
+
+alpha_values = [0.001 0.005 0.01 0.05 0.1];
+
+theta_alpha = zeros(3,length(alpha_values));
+J_alpha = zeros(1,length(alpha_values));
+
+for k = 1:length(alpha_values)
+
+    theta_start = zeros(3,1);
+
+    [theta_temp, J_temp] = Nonlinear_GradientDescent2( ...
+        x_au, y, theta_start, alpha_values(k), num_iter_fixed);
+
+    theta_alpha(:,k) = theta_temp;
+    J_alpha(k) = J_temp(end);
+
+end
+
+disp(' ')
+disp('NONLINEAR GD - ALPHA INVESTIGATION')
+disp(' ')
+disp('alpha          J_final        theta0        theta1        theta2')
+
+for k = 1:length(alpha_values)
+    fprintf('%8.4f     %10.6f    %10.6f    %10.6f    %10.6f\n', ...
+        alpha_values(k), ...
+        J_alpha(k), ...
+        theta_alpha(1,k), ...
+        theta_alpha(2,k), ...
+        theta_alpha(3,k));
+end
+ 
+NONLINEAR GD - ALPHA INVESTIGATION
+ 
+alpha          J_final        theta0        theta1        theta2
+  0.0010       0.041476      0.000646      0.999800      1.100000
+  0.0050       0.041475     -0.000559      0.999815      1.099989
+  0.0100       0.041475     -0.000581      0.999815      1.099989
+  0.0500       0.041475     -0.000582      0.999815      1.099989
+  0.1000       0.041475     -0.000582      0.999815      1.099989
+>> 
+>> 
+>> figure
+plot(num_iter_values,J_num_iter,'-o','LineWidth',1.5)
+xlabel('Number of iterations')
+ylabel('Final objective function value')
+title('Nonlinear GD: Effect of Number of Iterations')
+grid on
+>> 
+>> 
+>> figure
+semilogx(alpha_values,J_alpha,'-o','LineWidth',1.5)
+xlabel('Learning rate \alpha')
+ylabel('Final objective function value')
+title('Nonlinear GD: Effect of Learning Rate')
+grid on
+>> 
+>> 
+>> % =========================================================
+% FMINUNC COMPARISON
+% =========================================================
+
+theta_start = zeros(3,1);
+
+% Quasi-Newton
+options_QN = optimoptions('fminunc', ...
+    'Algorithm','quasi-newton', ...
+    'SpecifyObjectiveGradient',true, ...
+    'Display','off');
+
+tic
+[theta_QN,J_QN,exitflag_QN,output_QN] = fminunc( ...
+    @(theta) Nonlinear_ComputeCostwGrad(x_au,y,theta), ...
+    theta_start, options_QN);
+time_QN = toc;
+
+% Trust-Region
+options_TR = optimoptions('fminunc', ...
+    'Algorithm','trust-region', ...
+    'SpecifyObjectiveGradient',true, ...
+    'Display','off');
+
+tic
+[theta_TR,J_TR,exitflag_TR,output_TR] = fminunc( ...
+    @(theta) Nonlinear_ComputeCostwGrad(x_au,y,theta), ...
+    theta_start, options_TR);
+time_TR = toc;
+
+disp(' ')
+disp('FMINUNC COMPARISON')
+disp(' ')
+
+disp('Quasi-Newton:')
+disp(theta_QN)
+disp(['Objective = ',num2str(J_QN)])
+disp(['Time (s) = ',num2str(time_QN)])
+disp(['Iterations = ',num2str(output_QN.iterations)])
+
+disp(' ')
+disp('Trust-Region:')
+disp(theta_TR)
+disp(['Objective = ',num2str(J_TR)])
+disp(['Time (s) = ',num2str(time_TR)])
+disp(['Iterations = ',num2str(output_TR.iterations)])
+ 
+FMINUNC COMPARISON
+ 
+Quasi-Newton:
+   -0.0006
+    0.9998
+    1.1000
+
+Objective = 0.041475
+Time (s) = 0.12062
+Iterations = 8
+ 
+Trust-Region:
+   -0.0006
+    0.9998
+    1.1000
+
+Objective = 0.041475
+Time (s) = 0.080257
+Iterations = 3
+>> 
+>> save('NonlinearGD_Results.mat')
+>> 

@@ -1,0 +1,3 @@
+Method,AverageTourLength,SDTourLength,AverageRuntime,SDRuntime
+Simple Simulated Annealing,455.723597008148,4.47679015985148,0.24665296,0.00449398101612961
+Population-Based Simulated Annealing,457.092608606113,5.03086224606362,4.0376882,0.0456213708529237

@@ -1,0 +1,414 @@
+>> % =========================================================
+% SECTION 3(i): EFFECT OF NUMBER OF ITERATIONS
+% =========================================================
+
+num_iter_values = [5 10 20 50 100];
+alpha_fixed = 0.01;
+theta0_fixed = zeros(2,1);
+
+J_num_iter = zeros(size(num_iter_values));
+theta_num_iter = zeros(2,length(num_iter_values));
+
+for k = 1:length(num_iter_values)
+
+    [theta_temp, J_temp] = Linear_GradientDescent( ...
+        x_au, y, theta0_fixed, alpha_fixed, num_iter_values(k));
+
+    theta_num_iter(:,k) = theta_temp;
+    J_num_iter(k) = J_temp(end);
+
+end
+
+fprintf('\nSECTION 3(i): Number of Iterations\n');
+fprintf('Iterations       Final J          Theta0          Theta1\n');
+
+for k = 1:length(num_iter_values)
+
+    fprintf('%9d    %12.6f    %10.6f    %10.6f\n', ...
+        num_iter_values(k), ...
+        J_num_iter(k), ...
+        theta_num_iter(1,k), ...
+        theta_num_iter(2,k));
+
+end
+
+SECTION 3(i): Number of Iterations
+Iterations       Final J          Theta0          Theta1
+        5        3.945417      0.424390      2.642888
+       10        2.547343      0.490806      2.881550
+       20        2.499260      0.554093      2.897059
+       50        2.397821      0.726728      2.871587
+      100        2.251524      0.994273      2.831783
+>> figure
+
+plot(num_iter_values, J_num_iter, '-o', 'LineWidth', 1.5)
+
+xlabel('Number of iterations')
+ylabel('Final objective function value')
+title('Effect of Number of Iterations')
+grid on
+>> 
+>> 
+>> % =========================================================
+% SECTION 3(ii): EFFECT OF LEARNING RATE
+% =========================================================
+
+alpha_values = [1e-5 1e-4 1e-3 1e-2 5e-2 1e-1];
+
+theta0_fixed = zeros(2,1);
+
+% Average of Section 3(i) iteration values:
+% [5 10 20 50 100] = 37
+num_iter_fixed = 37;
+
+J_alpha = zeros(size(alpha_values));
+theta_alpha = zeros(2,length(alpha_values));
+
+
+% Run Gradient Descent for each learning rate
+for k = 1:length(alpha_values)
+
+    [theta_temp, J_temp] = Linear_GradientDescent( ...
+        x_au, y, theta0_fixed, ...
+        alpha_values(k), num_iter_fixed);
+
+    theta_alpha(:,k) = theta_temp;
+    J_alpha(k) = J_temp(end);
+
+end
+
+
+% Display results
+fprintf('\n');
+fprintf('=====================================================\n');
+fprintf('SECTION 3(ii): Learning Rate\n');
+fprintf('=====================================================\n');
+
+fprintf('Fixed number of iterations = %d\n\n', num_iter_fixed);
+
+fprintf('Alpha             Final J          Theta0          Theta1\n');
+fprintf('----------------------------------------------------------\n');
+
+for k = 1:length(alpha_values)
+
+    fprintf('%.6e    %12.6f    %10.6f    %10.6f\n', ...
+        alpha_values(k), ...
+        J_alpha(k), ...
+        theta_alpha(1,k), ...
+        theta_alpha(2,k));
+
+end
+
+
+% Plot effect of learning rate
+figure
+
+semilogx(alpha_values, J_alpha, '-o', ...
+    'LineWidth', 1.5)
+
+xlabel('Learning rate (\alpha)')
+ylabel('Final objective function value')
+title('Effect of Learning Rate')
+
+grid on
+
+=====================================================
+SECTION 3(ii): Learning Rate
+=====================================================
+Fixed number of iterations = 37
+
+Alpha             Final J          Theta0          Theta1
+----------------------------------------------------------
+1.000000e-05      162.907092      0.006278      0.040641
+1.000000e-04      127.016484      0.059209      0.382407
+1.000000e-03       11.961748      0.352736      2.215718
+1.000000e-02        2.440422      0.653088      2.882543
+5.000000e-02        2.114634      1.408009      2.826826
+1.000000e-01    186416257880848185782615678870618112.000000    14582301204792704.000000    98014988729698400.000000
+>> 
+>> 
+>> % =========================================================
+% SECTION 3(iv): TRADE-OFF BETWEEN LEARNING RATE AND
+% NUMBER OF ITERATIONS
+% =========================================================
+
+alpha_trade = [1e-4 1e-3 1e-2 0.05];
+
+iter_trade = [37 100 200];
+
+theta0_fixed = zeros(2,1);
+
+J_trade = zeros(length(alpha_trade), length(iter_trade));
+
+theta_trade = zeros(2, length(alpha_trade), length(iter_trade));
+
+
+% Run Gradient Descent for every combination
+for a = 1:length(alpha_trade)
+
+    for n = 1:length(iter_trade)
+
+        [theta_temp, J_temp] = Linear_GradientDescent( ...
+            x_au, y, theta0_fixed, ...
+            alpha_trade(a), iter_trade(n));
+
+        theta_trade(:,a,n) = theta_temp;
+
+        J_trade(a,n) = J_temp(end);
+
+    end
+
+end
+
+
+% Display results
+fprintf('\n');
+fprintf('=====================================================\n');
+fprintf('SECTION 3(iv): Alpha / Iteration Trade-off\n');
+fprintf('=====================================================\n');
+
+fprintf('\n');
+fprintf('Alpha          Iter=37        Iter=100       Iter=200\n');
+fprintf('-----------------------------------------------------\n');
+
+for a = 1:length(alpha_trade)
+
+    fprintf('%.6e    %12.6f    %12.6f    %12.6f\n', ...
+        alpha_trade(a), ...
+        J_trade(a,1), ...
+        J_trade(a,2), ...
+        J_trade(a,3));
+
+end
+
+
+% Plot the trade-off
+figure
+
+for a = 1:length(alpha_trade)
+
+    plot(iter_trade, J_trade(a,:), '-o', ...
+        'LineWidth', 1.5)
+
+    hold on
+
+end
+
+xlabel('Number of iterations')
+ylabel('Final objective function value')
+
+title('Trade-off Between Learning Rate and Number of Iterations')
+
+legend('\alpha = 10^{-4}', ...
+       '\alpha = 10^{-3}', ...
+       '\alpha = 10^{-2}', ...
+       '\alpha = 0.05', ...
+       'Location','best')
+
+grid on
+hold off
+
+=====================================================
+SECTION 3(iv): Alpha / Iteration Trade-off
+=====================================================
+
+Alpha          Iter=37        Iter=100       Iter=200
+-----------------------------------------------------
+1.000000e-04      127.016484       79.626823       38.573594
+1.000000e-03       11.961748        2.607270        2.499348
+1.000000e-02        2.440422        2.251524        2.027877
+5.000000e-02        2.114634        1.688170        1.545558
+>> 
+>> 
+>> % =========================================================
+% SECTION 4(a): INITIAL SOLUTIONS
+% =========================================================
+
+rng(1);    % Reproducible random numbers
+
+% Three different initial parameter sets
+theta_random = [ ...
+    zeros(2,1), ...
+    rand(2,1), ...
+    rand(2,1) + 3 ...
+];
+
+
+fprintf('\n');
+fprintf('=====================================================\n');
+fprintf('SECTION 4(a): INITIAL SOLUTIONS\n');
+fprintf('=====================================================\n');
+
+for k = 1:3
+
+    fprintf('Initial Solution %d: Theta0 = %.6f, Theta1 = %.6f\n', ...
+        k, ...
+        theta_random(1,k), ...
+        theta_random(2,k));
+
+end
+
+=====================================================
+SECTION 4(a): INITIAL SOLUTIONS
+=====================================================
+Initial Solution 1: Theta0 = 0.000000, Theta1 = 0.000000
+Initial Solution 2: Theta0 = 0.417022, Theta1 = 0.720324
+Initial Solution 3: Theta0 = 3.000114, Theta1 = 3.302333
+>> 
+>> 
+>> % =========================================================
+% SECTION 4(b): BEST PARAMETER SET
+% =========================================================
+
+alpha_best = 0.05;
+num_iter_best = 200;
+
+J_best_random = zeros(1,3);
+theta_best_random = zeros(2,3);
+
+
+for k = 1:3
+
+    theta_initial = theta_random(:,k);
+
+    [theta_temp, J_temp] = Linear_GradientDescent( ...
+        x_au, y, theta_initial, ...
+        alpha_best, num_iter_best);
+
+    theta_best_random(:,k) = theta_temp;
+
+    J_best_random(k) = J_temp(end);
+
+end
+
+
+fprintf('\n');
+fprintf('=====================================================\n');
+fprintf('SECTION 4(b): BEST PARAMETER SET\n');
+fprintf('=====================================================\n');
+
+fprintf('Alpha = %.6f\n', alpha_best);
+fprintf('Number of iterations = %d\n\n', num_iter_best);
+
+fprintf('Solution       Final Theta0       Final Theta1       Final J\n');
+fprintf('----------------------------------------------------------------\n');
+
+for k = 1:3
+
+    fprintf('%d              %12.6f       %12.6f       %12.6f\n', ...
+        k, ...
+        theta_best_random(1,k), ...
+        theta_best_random(2,k), ...
+        J_best_random(k));
+
+end
+
+=====================================================
+SECTION 4(b): BEST PARAMETER SET
+=====================================================
+Alpha = 0.050000
+Number of iterations = 200
+
+Solution       Final Theta0       Final Theta1       Final J
+----------------------------------------------------------------
+1                  3.261201           2.494518           1.545558
+2                  3.310044           2.487251           1.540853
+3                  3.656664           2.435682           1.520191
+>> 
+>> 
+>> % =========================================================
+% SECTION 4(c): WORST PARAMETER SET
+% =========================================================
+
+alpha_worst = 0.1;
+num_iter_worst = 37;
+
+J_worst_random = zeros(1,3);
+theta_worst_random = zeros(2,3);
+
+
+for k = 1:3
+
+    theta_initial = theta_random(:,k);
+
+    [theta_temp, J_temp] = Linear_GradientDescent( ...
+        x_au, y, theta_initial, ...
+        alpha_worst, num_iter_worst);
+
+    theta_worst_random(:,k) = theta_temp;
+
+    J_worst_random(k) = J_temp(end);
+
+end
+
+
+fprintf('\n');
+fprintf('=====================================================\n');
+fprintf('SECTION 4(c): WORST PARAMETER SET\n');
+fprintf('=====================================================\n');
+
+fprintf('Alpha = %.6f\n', alpha_worst);
+fprintf('Number of iterations = %d\n\n', num_iter_worst);
+
+fprintf('Solution       Final Theta0       Final Theta1       Final J\n');
+fprintf('----------------------------------------------------------------\n');
+
+for k = 1:3
+
+    fprintf('%d              %12.6e       %12.6e       %12.6e\n', ...
+        k, ...
+        theta_worst_random(1,k), ...
+        theta_worst_random(2,k), ...
+        J_worst_random(k));
+
+end
+
+=====================================================
+SECTION 4(c): WORST PARAMETER SET
+=====================================================
+Alpha = 0.100000
+Number of iterations = 37
+
+Solution       Final Theta0       Final Theta1       Final J
+----------------------------------------------------------------
+1              1.458230e+16       9.801499e+16       1.864163e+35
+2              1.075350e+16       7.227966e+16       1.013750e+35
+3              -3.763247e+15       -2.529467e+16       1.241529e+34
+>> 
+>> 
+>> % =========================================================
+% SECTION 4(d): CONVERGENCE FROM DIFFERENT INITIAL SOLUTIONS - BEST PARAMETER SET
+% =========================================================
+
+figure
+
+for k = 1:3
+
+    theta_initial = theta_random(:,k);
+
+    [theta_temp, J_temp] = Linear_GradientDescent( ...
+        x_au, y, theta_initial, ...
+        alpha_best, num_iter_best);
+
+    plot(1:num_iter_best, J_temp, ...
+        'LineWidth', 1.5)
+
+    hold on
+
+end
+
+xlabel('Iteration')
+ylabel('Objective function value')
+
+title('Effect of Initial Solutions on Convergence')
+
+legend('Initial Solution 1', ...
+       'Initial Solution 2', ...
+       'Initial Solution 3', ...
+       'Location','best')
+
+grid on
+hold off
+>> load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+>> load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+>> 

@@ -1,0 +1,301 @@
+load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+internal.matlab.datatoolsservices.VariableUtils.saveWorkspace
+load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+Linear_GradientDescent
+{Not enough input arguments.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('Linear_GradientDescent', '/MATLAB Drive/Ass-1, GradientDecent/Linear_GradientDescent.m', 6)" style="font-weight:bold">Linear_GradientDescent</a> (<a href="matlab: opentoline('/MATLAB Drive/Ass-1, GradientDecent/Linear_GradientDescent.m',6,0)">line 6</a>)
+M = length(y); % number of training examples
+           ^
+} 
+Linear_Execute_Me
+Obj. Value for True Param. = 1.5517
+Obj. Value for Radom Param. = 28.9081
+Running Gradient Descent ...
+Theta found by gradient descent: Theta0 = 0.77097, Theta1 = 2.8592
+Expected Theta values: Theta0 = 3.1, Theta1 = 2.5
+load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+load("/MATLAB Drive/Ass-1, GradientDecent/LinearGD.mat")
+whos
+  Name                      Size             Bytes  Class     Attributes
+
+  J                         1x6                 48  double              
+  J_alpha                   1x6                 48  double              
+  J_best_random             1x3                 24  double              
+  J_num_iter                1x5                 40  double              
+  J_temp                  200x1               1600  double              
+  J_trade                   4x3                 96  double              
+  J_worst_random            1x3                 24  double              
+  Jtemp                   100x1                800  double              
+  a                         1x1                  8  double              
+  alpha                     1x6                 48  double              
+  alpha_best                1x1                  8  double              
+  alpha_fixed               1x1                  8  double              
+  alpha_trade               1x4                 32  double              
+  alpha_values              1x6                 48  double              
+  alpha_worst               1x1                  8  double              
+  i                         1x1                  8  double              
+  iter_trade                1x3                 24  double              
+  k                         1x1                  8  double              
+  n                         1x1                  8  double              
+  num_iter                  1x1                  8  double              
+  num_iter_best             1x1                  8  double              
+  num_iter_fixed            1x1                  8  double              
+  num_iter_values           1x5                 40  double              
+  num_iter_worst            1x1                  8  double              
+  theta                     2x1                 16  double              
+  theta0                    2x1                 16  double              
+  theta0_fixed              2x1                 16  double              
+  theta_0t                  1x1                  8  double              
+  theta_1t                  1x1                  8  double              
+  theta_alpha               2x6                 96  double              
+  theta_best_random         2x3                 48  double              
+  theta_initial             2x1                 16  double              
+  theta_num_iter            2x5                 80  double              
+  theta_random              2x3                 48  double              
+  theta_temp                2x1                 16  double              
+  theta_trade               2x4x3              192  double              
+  theta_worst_random        2x3                 48  double              
+  x                        91x1                728  double              
+  x_au                     91x2               1456  double              
+  y                        91x1                728  double              
+
+num_iter_values
+
+num_iter_values =
+
+     5    10    20    50   100
+
+J_num_iter
+
+J_num_iter =
+
+    3.9454    2.5473    2.4993    2.3978    2.2515
+
+theta_num_iter
+
+theta_num_iter =
+
+    0.4244    0.4908    0.5541    0.7267    0.9943
+    2.6429    2.8815    2.8971    2.8716    2.8318
+
+alpha_values
+
+alpha_values =
+
+    0.0000    0.0001    0.0010    0.0100    0.0500    0.1000
+
+J_alpha
+
+J_alpha =
+
+   1.0e+35 *
+
+    0.0000    0.0000    0.0000    0.0000    0.0000    1.8642
+
+theta_alpha
+
+theta_alpha =
+
+   1.0e+16 *
+
+    0.0000    0.0000    0.0000    0.0000    0.0000    1.4582
+    0.0000    0.0000    0.0000    0.0000    0.0000    9.8015
+
+disp('Diary is now recording.')
+Diary is now recording.
+theta_GD0 = zeros(3,1);
+
+[theta_GD, J_GD] = Nonlinear_GradientDescent2( ...
+    x_au, y, theta_GD0, 0.05, 1000);
+theta_GD
+
+theta_GD =
+
+   -0.0006
+    0.9998
+    1.1000
+
+J_GD(end)
+
+ans =
+
+    0.0415
+
+ans =
+ ans =
+      ↑
+{Error: Unexpected end of line. Check for missing or extra characters.
+} 
+% =========================================================
+% NONLINEAR GD - ITERATION INVESTIGATION
+% =========================================================
+
+theta_true = [0; 1; 1.1];
+alpha_fixed = 0.05;
+
+num_iter_values = [100 250 500 1000 2000];
+
+theta_num_iter = zeros(3,length(num_iter_values));
+J_num_iter = zeros(1,length(num_iter_values));
+
+for k = 1:length(num_iter_values)
+
+    theta_start = zeros(3,1);
+
+    [theta_temp, J_temp] = Nonlinear_GradientDescent2( ...
+        x_au, y, theta_start, alpha_fixed, num_iter_values(k));
+
+    theta_num_iter(:,k) = theta_temp;
+    J_num_iter(k) = J_temp(end);
+
+end
+
+disp(' ')
+ 
+disp('NONLINEAR GD - NUM_ITER INVESTIGATION')
+NONLINEAR GD - NUM_ITER INVESTIGATION
+disp(' ')
+ 
+disp('num_iter       J_final        theta0        theta1        theta2')
+num_iter       J_final        theta0        theta1        theta2
+
+for k = 1:length(num_iter_values)
+    fprintf('%6d     %10.6f    %10.6f    %10.6f    %10.6f\n', ...
+        num_iter_values(k), ...
+        J_num_iter(k), ...
+        theta_num_iter(1,k), ...
+        theta_num_iter(2,k), ...
+        theta_num_iter(3,k));
+end
+   100       0.041475     -0.000562      0.999815      1.099989
+   250       0.041475     -0.000582      0.999815      1.099989
+   500       0.041475     -0.000582      0.999815      1.099989
+  1000       0.041475     -0.000582      0.999815      1.099989
+  2000       0.041475     -0.000582      0.999815      1.099989
+% =========================================================
+% NONLINEAR GD - ALPHA INVESTIGATION
+% =========================================================
+
+num_iter_fixed = 1000;
+
+alpha_values = [0.001 0.005 0.01 0.05 0.1];
+
+theta_alpha = zeros(3,length(alpha_values));
+J_alpha = zeros(1,length(alpha_values));
+
+for k = 1:length(alpha_values)
+
+    theta_start = zeros(3,1);
+
+    [theta_temp, J_temp] = Nonlinear_GradientDescent2( ...
+        x_au, y, theta_start, alpha_values(k), num_iter_fixed);
+
+    theta_alpha(:,k) = theta_temp;
+    J_alpha(k) = J_temp(end);
+
+end
+
+disp(' ')
+ 
+disp('NONLINEAR GD - ALPHA INVESTIGATION')
+NONLINEAR GD - ALPHA INVESTIGATION
+disp(' ')
+ 
+disp('alpha          J_final        theta0        theta1        theta2')
+alpha          J_final        theta0        theta1        theta2
+
+for k = 1:length(alpha_values)
+    fprintf('%8.4f     %10.6f    %10.6f    %10.6f    %10.6f\n', ...
+        alpha_values(k), ...
+        J_alpha(k), ...
+        theta_alpha(1,k), ...
+        theta_alpha(2,k), ...
+        theta_alpha(3,k));
+end
+  0.0010       0.041476      0.000646      0.999800      1.100000
+  0.0050       0.041475     -0.000559      0.999815      1.099989
+  0.0100       0.041475     -0.000581      0.999815      1.099989
+  0.0500       0.041475     -0.000582      0.999815      1.099989
+  0.1000       0.041475     -0.000582      0.999815      1.099989
+figure
+plot(num_iter_values,J_num_iter,'-o','LineWidth',1.5)
+xlabel('Number of iterations')
+ylabel('Final objective function value')
+title('Nonlinear GD: Effect of Number of Iterations')
+grid on
+figure
+semilogx(alpha_values,J_alpha,'-o','LineWidth',1.5)
+xlabel('Learning rate \alpha')
+ylabel('Final objective function value')
+title('Nonlinear GD: Effect of Learning Rate')
+grid on
+% =========================================================
+% FMINUNC COMPARISON
+% =========================================================
+
+theta_start = zeros(3,1);
+
+% Quasi-Newton
+options_QN = optimoptions('fminunc', ...
+    'Algorithm','quasi-newton', ...
+    'SpecifyObjectiveGradient',true, ...
+    'Display','off');
+
+tic
+[theta_QN,J_QN,exitflag_QN,output_QN] = fminunc( ...
+    @(theta) Nonlinear_ComputeCostwGrad(x_au,y,theta), ...
+    theta_start, options_QN);
+time_QN = toc;
+
+% Trust-Region
+options_TR = optimoptions('fminunc', ...
+    'Algorithm','trust-region', ...
+    'SpecifyObjectiveGradient',true, ...
+    'Display','off');
+
+tic
+[theta_TR,J_TR,exitflag_TR,output_TR] = fminunc( ...
+    @(theta) Nonlinear_ComputeCostwGrad(x_au,y,theta), ...
+    theta_start, options_TR);
+time_TR = toc;
+
+disp(' ')
+ 
+disp('FMINUNC COMPARISON')
+FMINUNC COMPARISON
+disp(' ')
+ 
+
+disp('Quasi-Newton:')
+Quasi-Newton:
+disp(theta_QN)
+   -0.0006
+    0.9998
+    1.1000
+
+disp(['Objective = ',num2str(J_QN)])
+Objective = 0.041475
+disp(['Time (s) = ',num2str(time_QN)])
+Time (s) = 0.12062
+disp(['Iterations = ',num2str(output_QN.iterations)])
+Iterations = 8
+
+disp(' ')
+ 
+disp('Trust-Region:')
+Trust-Region:
+disp(theta_TR)
+   -0.0006
+    0.9998
+    1.1000
+
+disp(['Objective = ',num2str(J_TR)])
+Objective = 0.041475
+disp(['Time (s) = ',num2str(time_TR)])
+Time (s) = 0.080257
+disp(['Iterations = ',num2str(output_TR.iterations)])
+Iterations = 3
+save('NonlinearGD_Results.mat')
+internal.matlab.datatoolsservices.VariableUtils.saveWorkspace

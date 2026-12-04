@@ -1,0 +1,538 @@
+
+Maximum Iteration = 200
+Run 1/25: Tour Length = 1100.3850, Runtime = 0.0272 s
+Run 2/25: Tour Length = 1088.1962, Runtime = 0.0264 s
+Run 3/25: Tour Length = 1059.4287, Runtime = 0.0267 s
+Run 4/25: Tour Length = 1070.7721, Runtime = 0.0267 s
+Run 5/25: Tour Length = 1072.8939, Runtime = 0.0268 s
+Run 6/25: Tour Length = 1061.9739, Runtime = 0.0270 s
+Run 7/25: Tour Length = 1061.6921, Runtime = 0.0267 s
+Run 8/25: Tour Length = 1107.9469, Runtime = 0.0271 s
+Run 9/25: Tour Length = 1108.7163, Runtime = 0.0265 s
+Run 10/25: Tour Length = 1121.0154, Runtime = 0.0270 s
+Run 11/25: Tour Length = 1046.2531, Runtime = 0.0271 s
+Run 12/25: Tour Length = 1077.9448, Runtime = 0.0265 s
+Run 13/25: Tour Length = 1177.9324, Runtime = 0.0281 s
+Run 14/25: Tour Length = 1126.7689, Runtime = 0.0264 s
+Run 15/25: Tour Length = 1092.1133, Runtime = 0.0267 s
+Run 16/25: Tour Length = 1075.3849, Runtime = 0.0259 s
+Run 17/25: Tour Length = 1099.2858, Runtime = 0.0264 s
+Run 18/25: Tour Length = 1103.9814, Runtime = 0.0261 s
+Run 19/25: Tour Length = 1102.4089, Runtime = 0.0259 s
+Run 20/25: Tour Length = 1062.0958, Runtime = 0.0260 s
+Run 21/25: Tour Length = 1067.1432, Runtime = 0.0259 s
+Run 22/25: Tour Length = 1154.9061, Runtime = 0.0258 s
+Run 23/25: Tour Length = 1125.2147, Runtime = 0.0277 s
+Run 24/25: Tour Length = 1115.9136, Runtime = 0.0272 s
+Run 25/25: Tour Length = 1120.7676, Runtime = 0.0274 s
+
+Maximum Iteration = 400
+Run 1/25: Tour Length = 1028.1817, Runtime = 0.0548 s
+Run 2/25: Tour Length = 1109.9230, Runtime = 0.0537 s
+Run 3/25: Tour Length = 1084.2515, Runtime = 0.0551 s
+Run 4/25: Tour Length = 1069.2889, Runtime = 0.0564 s
+Run 5/25: Tour Length = 1071.9208, Runtime = 0.0543 s
+Run 6/25: Tour Length = 1074.0181, Runtime = 0.0583 s
+Run 7/25: Tour Length = 1048.1751, Runtime = 0.0541 s
+Run 8/25: Tour Length = 1095.7246, Runtime = 0.0544 s
+Run 9/25: Tour Length = 1037.9331, Runtime = 0.0605 s
+Run 10/25: Tour Length = 1030.2198, Runtime = 0.0530 s
+Run 11/25: Tour Length = 993.7623, Runtime = 0.0518 s
+Run 12/25: Tour Length = 1054.7944, Runtime = 0.0520 s
+Run 13/25: Tour Length = 1014.2799, Runtime = 0.0522 s
+Run 14/25: Tour Length = 996.1660, Runtime = 0.0528 s
+Run 15/25: Tour Length = 971.8787, Runtime = 0.0522 s
+Run 16/25: Tour Length = 1015.2880, Runtime = 0.0535 s
+Run 17/25: Tour Length = 1035.6233, Runtime = 0.0518 s
+Run 18/25: Tour Length = 1035.1175, Runtime = 0.0529 s
+Run 19/25: Tour Length = 1062.1319, Runtime = 0.0518 s
+Run 20/25: Tour Length = 993.4568, Runtime = 0.0534 s
+Run 21/25: Tour Length = 1052.9528, Runtime = 0.0522 s
+Run 22/25: Tour Length = 1100.3715, Runtime = 0.0538 s
+Run 23/25: Tour Length = 1051.1982, Runtime = 0.0523 s
+Run 24/25: Tour Length = 979.6932, Runtime = 0.0517 s
+Run 25/25: Tour Length = 1030.7708, Runtime = 0.0517 s
+
+Maximum Iteration = 600
+Run 1/25: Tour Length = 869.9812, Runtime = 0.0781 s
+Run 2/25: Tour Length = 856.2133, Runtime = 0.0777 s
+Run 3/25: Tour Length = 733.9463, Runtime = 0.0777 s
+Run 4/25: Tour Length = 788.7285, Runtime = 0.0778 s
+Run 5/25: Tour Length = 668.7804, Runtime = 0.0947 s
+Run 6/25: Tour Length = 870.7625, Runtime = 0.0805 s
+Run 7/25: Tour Length = 788.3958, Runtime = 0.0808 s
+Run 8/25: Tour Length = 977.2629, Runtime = 0.0811 s
+Run 9/25: Tour Length = 786.8920, Runtime = 0.0795 s
+Run 10/25: Tour Length = 849.0203, Runtime = 0.0810 s
+Run 11/25: Tour Length = 922.5787, Runtime = 0.0862 s
+Run 12/25: Tour Length = 881.5830, Runtime = 0.0784 s
+Run 13/25: Tour Length = 868.9940, Runtime = 0.0798 s
+Run 14/25: Tour Length = 822.2459, Runtime = 0.0781 s
+Run 15/25: Tour Length = 788.5513, Runtime = 0.0790 s
+Run 16/25: Tour Length = 953.5001, Runtime = 0.0796 s
+Run 17/25: Tour Length = 851.6756, Runtime = 0.0790 s
+Run 18/25: Tour Length = 806.2856, Runtime = 0.0792 s
+Run 19/25: Tour Length = 807.9766, Runtime = 0.0788 s
+Run 20/25: Tour Length = 846.4479, Runtime = 0.0795 s
+Run 21/25: Tour Length = 757.6549, Runtime = 0.0794 s
+Run 22/25: Tour Length = 785.0978, Runtime = 0.0806 s
+Run 23/25: Tour Length = 900.7511, Runtime = 0.0803 s
+Run 24/25: Tour Length = 924.5112, Runtime = 0.0855 s
+Run 25/25: Tour Length = 715.7134, Runtime = 0.0803 s
+
+Maximum Iteration = 800
+Run 1/25: Tour Length = 481.7463, Runtime = 0.1116 s
+Run 2/25: Tour Length = 468.6598, Runtime = 0.1037 s
+Run 3/25: Tour Length = 486.3022, Runtime = 0.1040 s
+Run 4/25: Tour Length = 510.1092, Runtime = 0.1053 s
+Run 5/25: Tour Length = 487.0088, Runtime = 0.1055 s
+Run 6/25: Tour Length = 465.5662, Runtime = 0.1051 s
+Run 7/25: Tour Length = 465.8873, Runtime = 0.1047 s
+Run 8/25: Tour Length = 496.0231, Runtime = 0.1063 s
+Run 9/25: Tour Length = 560.0226, Runtime = 0.1199 s
+Run 10/25: Tour Length = 531.2226, Runtime = 0.1034 s
+Run 11/25: Tour Length = 524.9919, Runtime = 0.1030 s
+Run 12/25: Tour Length = 538.6611, Runtime = 0.1029 s
+Run 13/25: Tour Length = 496.1655, Runtime = 0.1078 s
+Run 14/25: Tour Length = 464.0751, Runtime = 0.1047 s
+Run 15/25: Tour Length = 484.5967, Runtime = 0.1082 s
+Run 16/25: Tour Length = 508.5629, Runtime = 0.1041 s
+Run 17/25: Tour Length = 481.8232, Runtime = 0.1042 s
+Run 18/25: Tour Length = 472.2650, Runtime = 0.1033 s
+Run 19/25: Tour Length = 484.7037, Runtime = 0.1052 s
+Run 20/25: Tour Length = 466.4458, Runtime = 0.1040 s
+Run 21/25: Tour Length = 458.5744, Runtime = 0.1036 s
+Run 22/25: Tour Length = 470.8400, Runtime = 0.1036 s
+Run 23/25: Tour Length = 482.6362, Runtime = 0.1048 s
+Run 24/25: Tour Length = 464.5210, Runtime = 0.1034 s
+Run 25/25: Tour Length = 461.9776, Runtime = 0.1048 s
+
+Maximum Iteration = 1000
+Run 1/25: Tour Length = 463.1221, Runtime = 0.1297 s
+Run 2/25: Tour Length = 453.9943, Runtime = 0.1318 s
+Run 3/25: Tour Length = 464.1531, Runtime = 0.1302 s
+Run 4/25: Tour Length = 470.8041, Runtime = 0.1378 s
+Run 5/25: Tour Length = 455.1975, Runtime = 0.1313 s
+Run 6/25: Tour Length = 458.3825, Runtime = 0.1301 s
+Run 7/25: Tour Length = 455.6033, Runtime = 0.1290 s
+Run 8/25: Tour Length = 453.9943, Runtime = 0.1309 s
+Run 9/25: Tour Length = 460.7583, Runtime = 0.1295 s
+Run 10/25: Tour Length = 455.2234, Runtime = 0.1294 s
+Run 11/25: Tour Length = 453.2505, Runtime = 0.1289 s
+Run 12/25: Tour Length = 455.1975, Runtime = 0.1291 s
+Run 13/25: Tour Length = 453.2505, Runtime = 0.1303 s
+Run 14/25: Tour Length = 458.5066, Runtime = 0.1296 s
+Run 15/25: Tour Length = 457.1764, Runtime = 0.1289 s
+Run 16/25: Tour Length = 459.6400, Runtime = 0.1288 s
+Run 17/25: Tour Length = 453.8830, Runtime = 0.1290 s
+Run 18/25: Tour Length = 461.0376, Runtime = 0.1284 s
+Run 19/25: Tour Length = 466.0565, Runtime = 0.1296 s
+Run 20/25: Tour Length = 468.8841, Runtime = 0.1293 s
+Run 21/25: Tour Length = 466.2039, Runtime = 0.1283 s
+Run 22/25: Tour Length = 457.1764, Runtime = 0.1281 s
+Run 23/25: Tour Length = 463.0882, Runtime = 0.1287 s
+Run 24/25: Tour Length = 455.9413, Runtime = 0.1291 s
+Run 25/25: Tour Length = 453.2505, Runtime = 0.1292 s
+
+Maximum Iteration = 1200
+Run 1/25: Tour Length = 454.8595, Runtime = 0.1557 s
+Run 2/25: Tour Length = 453.2505, Runtime = 0.1615 s
+Run 3/25: Tour Length = 454.8595, Runtime = 0.1550 s
+Run 4/25: Tour Length = 467.0138, Runtime = 0.1539 s
+Run 5/25: Tour Length = 453.8830, Runtime = 0.1549 s
+Run 6/25: Tour Length = 467.0674, Runtime = 0.1591 s
+Run 7/25: Tour Length = 473.6027, Runtime = 0.1546 s
+Run 8/25: Tour Length = 458.8377, Runtime = 0.1538 s
+Run 9/25: Tour Length = 453.2505, Runtime = 0.1555 s
+Run 10/25: Tour Length = 466.2039, Runtime = 0.1550 s
+Run 11/25: Tour Length = 461.5329, Runtime = 0.1541 s
+Run 12/25: Tour Length = 455.2820, Runtime = 0.1547 s
+Run 13/25: Tour Length = 453.8830, Runtime = 0.1541 s
+Run 14/25: Tour Length = 454.8595, Runtime = 0.1544 s
+Run 15/25: Tour Length = 454.8595, Runtime = 0.1578 s
+Run 16/25: Tour Length = 466.2039, Runtime = 0.1560 s
+Run 17/25: Tour Length = 455.6033, Runtime = 0.1575 s
+Run 18/25: Tour Length = 455.2820, Runtime = 0.1558 s
+Run 19/25: Tour Length = 465.6148, Runtime = 0.1564 s
+Run 20/25: Tour Length = 454.8595, Runtime = 0.1569 s
+Run 21/25: Tour Length = 455.7231, Runtime = 0.1627 s
+Run 22/25: Tour Length = 469.2615, Runtime = 0.1558 s
+Run 23/25: Tour Length = 470.8041, Runtime = 0.1550 s
+Run 24/25: Tour Length = 453.8830, Runtime = 0.1556 s
+Run 25/25: Tour Length = 467.0138, Runtime = 0.1556 s
+ 
+==============================================
+Maximum Iteration Results
+==============================================
+    MaxIterations    MeanTourLength    SDTourLength    MeanRuntime    SDRuntime 
+    _____________    ______________    ____________    ___________    __________
+
+         200               1096           31.744         0.02669      0.00058739
+         400             1041.5           37.521        0.053625       0.0021568
+         600             832.94           74.193          0.0805        0.003599
+         800             488.54           26.769         0.10548       0.0035679
+        1000             458.95           5.2177          0.1298       0.0018997
+        1200              459.9           6.6629         0.15605       0.0022306
+
+
+Maximum Sub-Iteration = 5
+Run 1/25: Tour Length = 554.6702, Runtime = 0.0542 s
+Run 2/25: Tour Length = 581.2516, Runtime = 0.0524 s
+Run 3/25: Tour Length = 624.8582, Runtime = 0.0533 s
+Run 4/25: Tour Length = 533.8097, Runtime = 0.0520 s
+Run 5/25: Tour Length = 501.1433, Runtime = 0.0520 s
+Run 6/25: Tour Length = 561.8630, Runtime = 0.0531 s
+Run 7/25: Tour Length = 533.7319, Runtime = 0.0537 s
+Run 8/25: Tour Length = 516.7858, Runtime = 0.0541 s
+Run 9/25: Tour Length = 583.3251, Runtime = 0.0546 s
+Run 10/25: Tour Length = 504.5626, Runtime = 0.0535 s
+Run 11/25: Tour Length = 620.3591, Runtime = 0.0535 s
+Run 12/25: Tour Length = 564.1694, Runtime = 0.0522 s
+Run 13/25: Tour Length = 547.0855, Runtime = 0.0534 s
+Run 14/25: Tour Length = 580.6696, Runtime = 0.0534 s
+Run 15/25: Tour Length = 517.9841, Runtime = 0.0526 s
+Run 16/25: Tour Length = 578.3991, Runtime = 0.0526 s
+Run 17/25: Tour Length = 539.2251, Runtime = 0.0535 s
+Run 18/25: Tour Length = 551.5549, Runtime = 0.0528 s
+Run 19/25: Tour Length = 605.0426, Runtime = 0.0526 s
+Run 20/25: Tour Length = 577.5552, Runtime = 0.0527 s
+Run 21/25: Tour Length = 519.1066, Runtime = 0.0527 s
+Run 22/25: Tour Length = 508.7220, Runtime = 0.0530 s
+Run 23/25: Tour Length = 574.2092, Runtime = 0.0535 s
+Run 24/25: Tour Length = 566.3514, Runtime = 0.0532 s
+Run 25/25: Tour Length = 670.8424, Runtime = 0.0529 s
+
+Maximum Sub-Iteration = 10
+Run 1/25: Tour Length = 496.4566, Runtime = 0.1050 s
+Run 2/25: Tour Length = 468.7625, Runtime = 0.1039 s
+Run 3/25: Tour Length = 526.4849, Runtime = 0.1052 s
+Run 4/25: Tour Length = 483.3545, Runtime = 0.1032 s
+Run 5/25: Tour Length = 477.8163, Runtime = 0.1043 s
+Run 6/25: Tour Length = 483.0765, Runtime = 0.1038 s
+Run 7/25: Tour Length = 481.9689, Runtime = 0.1036 s
+Run 8/25: Tour Length = 551.2380, Runtime = 0.1053 s
+Run 9/25: Tour Length = 514.6252, Runtime = 0.1097 s
+Run 10/25: Tour Length = 464.7331, Runtime = 0.1027 s
+Run 11/25: Tour Length = 482.9756, Runtime = 0.1056 s
+Run 12/25: Tour Length = 523.9448, Runtime = 0.1039 s
+Run 13/25: Tour Length = 519.6999, Runtime = 0.1041 s
+Run 14/25: Tour Length = 465.6339, Runtime = 0.1046 s
+Run 15/25: Tour Length = 500.4297, Runtime = 0.1032 s
+Run 16/25: Tour Length = 477.5626, Runtime = 0.1034 s
+Run 17/25: Tour Length = 477.1662, Runtime = 0.1045 s
+Run 18/25: Tour Length = 517.4632, Runtime = 0.1041 s
+Run 19/25: Tour Length = 576.1219, Runtime = 0.1074 s
+Run 20/25: Tour Length = 466.3082, Runtime = 0.1036 s
+Run 21/25: Tour Length = 516.9383, Runtime = 0.1050 s
+Run 22/25: Tour Length = 487.2144, Runtime = 0.1031 s
+Run 23/25: Tour Length = 492.8131, Runtime = 0.1031 s
+Run 24/25: Tour Length = 463.9045, Runtime = 0.1032 s
+Run 25/25: Tour Length = 517.7435, Runtime = 0.1036 s
+
+Maximum Sub-Iteration = 15
+Run 1/25: Tour Length = 482.3708, Runtime = 0.1541 s
+Run 2/25: Tour Length = 461.2947, Runtime = 0.1548 s
+Run 3/25: Tour Length = 468.8989, Runtime = 0.1561 s
+Run 4/25: Tour Length = 468.4542, Runtime = 0.1553 s
+Run 5/25: Tour Length = 488.6009, Runtime = 0.1552 s
+Run 6/25: Tour Length = 459.8002, Runtime = 0.1554 s
+Run 7/25: Tour Length = 465.4122, Runtime = 0.1546 s
+Run 8/25: Tour Length = 482.3026, Runtime = 0.1625 s
+Run 9/25: Tour Length = 471.1777, Runtime = 0.1543 s
+Run 10/25: Tour Length = 486.4169, Runtime = 0.1598 s
+Run 11/25: Tour Length = 495.8416, Runtime = 0.1573 s
+Run 12/25: Tour Length = 482.1080, Runtime = 0.1567 s
+Run 13/25: Tour Length = 464.8914, Runtime = 0.1550 s
+Run 14/25: Tour Length = 478.7484, Runtime = 0.1536 s
+Run 15/25: Tour Length = 480.2138, Runtime = 0.1575 s
+Run 16/25: Tour Length = 463.9695, Runtime = 0.1561 s
+Run 17/25: Tour Length = 463.2149, Runtime = 0.1566 s
+Run 18/25: Tour Length = 483.6459, Runtime = 0.1579 s
+Run 19/25: Tour Length = 481.7344, Runtime = 0.1550 s
+Run 20/25: Tour Length = 457.9932, Runtime = 0.1554 s
+Run 21/25: Tour Length = 486.3961, Runtime = 0.1572 s
+Run 22/25: Tour Length = 485.4429, Runtime = 0.1560 s
+Run 23/25: Tour Length = 463.4411, Runtime = 0.1561 s
+Run 24/25: Tour Length = 464.6479, Runtime = 0.1561 s
+Run 25/25: Tour Length = 458.0653, Runtime = 0.1560 s
+ 
+==============================================
+Maximum Sub-Iteration Results
+==============================================
+    MaxSubIterations    MeanTourLength    SDTourLength    MeanRuntime    SDRuntime 
+    ________________    ______________    ____________    ___________    __________
+
+            5               560.69           41.348        0.053102      0.00066167
+           10               497.38           28.718         0.10436        0.001514
+           15                473.8           11.287         0.15619       0.0018923
+
+
+Temperature = 1.00
+Run 1/25: Tour Length = 463.2149, Runtime = 0.1048 s
+Run 2/25: Tour Length = 465.1537, Runtime = 0.1048 s
+Run 3/25: Tour Length = 464.5948, Runtime = 0.1201 s
+Run 4/25: Tour Length = 453.9943, Runtime = 0.1048 s
+Run 5/25: Tour Length = 471.7583, Runtime = 0.1027 s
+Run 6/25: Tour Length = 460.8947, Runtime = 0.1018 s
+Run 7/25: Tour Length = 468.2752, Runtime = 0.1056 s
+Run 8/25: Tour Length = 475.9446, Runtime = 0.1040 s
+Run 9/25: Tour Length = 459.6489, Runtime = 0.1016 s
+Run 10/25: Tour Length = 470.8041, Runtime = 0.1042 s
+Run 11/25: Tour Length = 469.4832, Runtime = 0.1123 s
+Run 12/25: Tour Length = 455.2820, Runtime = 0.1116 s
+Run 13/25: Tour Length = 454.2035, Runtime = 0.1062 s
+Run 14/25: Tour Length = 455.1975, Runtime = 0.1051 s
+Run 15/25: Tour Length = 456.4669, Runtime = 0.1036 s
+Run 16/25: Tour Length = 457.1117, Runtime = 0.1028 s
+Run 17/25: Tour Length = 454.8595, Runtime = 0.1134 s
+Run 18/25: Tour Length = 454.8595, Runtime = 0.1090 s
+Run 19/25: Tour Length = 454.8595, Runtime = 0.1041 s
+Run 20/25: Tour Length = 454.2035, Runtime = 0.1047 s
+Run 21/25: Tour Length = 463.2149, Runtime = 0.1117 s
+Run 22/25: Tour Length = 466.2039, Runtime = 0.1135 s
+Run 23/25: Tour Length = 466.2039, Runtime = 0.1160 s
+Run 24/25: Tour Length = 454.2035, Runtime = 0.1050 s
+Run 25/25: Tour Length = 455.7231, Runtime = 0.1020 s
+
+Temperature = 5.00
+Run 1/25: Tour Length = 465.3702, Runtime = 0.1041 s
+Run 2/25: Tour Length = 461.0785, Runtime = 0.1046 s
+Run 3/25: Tour Length = 493.6984, Runtime = 0.1118 s
+Run 4/25: Tour Length = 479.2078, Runtime = 0.1048 s
+Run 5/25: Tour Length = 481.8665, Runtime = 0.1121 s
+Run 6/25: Tour Length = 503.5282, Runtime = 0.1119 s
+Run 7/25: Tour Length = 490.3843, Runtime = 0.1043 s
+Run 8/25: Tour Length = 462.8677, Runtime = 0.1040 s
+Run 9/25: Tour Length = 453.2505, Runtime = 0.1203 s
+Run 10/25: Tour Length = 458.8602, Runtime = 0.1076 s
+Run 11/25: Tour Length = 470.7664, Runtime = 0.1031 s
+Run 12/25: Tour Length = 455.1975, Runtime = 0.1022 s
+Run 13/25: Tour Length = 487.4325, Runtime = 0.1024 s
+Run 14/25: Tour Length = 479.7940, Runtime = 0.1030 s
+Run 15/25: Tour Length = 462.6307, Runtime = 0.1034 s
+Run 16/25: Tour Length = 468.4059, Runtime = 0.1050 s
+Run 17/25: Tour Length = 467.5748, Runtime = 0.1085 s
+Run 18/25: Tour Length = 484.1427, Runtime = 0.1025 s
+Run 19/25: Tour Length = 479.0393, Runtime = 0.1014 s
+Run 20/25: Tour Length = 491.7417, Runtime = 0.1011 s
+Run 21/25: Tour Length = 470.8079, Runtime = 0.1017 s
+Run 22/25: Tour Length = 458.4370, Runtime = 0.1043 s
+Run 23/25: Tour Length = 457.4958, Runtime = 0.1038 s
+Run 24/25: Tour Length = 461.0270, Runtime = 0.1089 s
+Run 25/25: Tour Length = 461.4993, Runtime = 0.1040 s
+
+Temperature = 10.00
+Run 1/25: Tour Length = 488.3269, Runtime = 0.1058 s
+Run 2/25: Tour Length = 487.8495, Runtime = 0.1091 s
+Run 3/25: Tour Length = 492.8277, Runtime = 0.1409 s
+Run 4/25: Tour Length = 519.6644, Runtime = 0.1039 s
+Run 5/25: Tour Length = 485.0305, Runtime = 0.1031 s
+Run 6/25: Tour Length = 473.4904, Runtime = 0.1065 s
+Run 7/25: Tour Length = 522.6026, Runtime = 0.1097 s
+Run 8/25: Tour Length = 525.8646, Runtime = 0.1104 s
+Run 9/25: Tour Length = 496.4943, Runtime = 0.1103 s
+Run 10/25: Tour Length = 484.2745, Runtime = 0.1078 s
+Run 11/25: Tour Length = 516.2375, Runtime = 0.1047 s
+Run 12/25: Tour Length = 471.6706, Runtime = 0.1061 s
+Run 13/25: Tour Length = 485.9400, Runtime = 0.1060 s
+Run 14/25: Tour Length = 491.2297, Runtime = 0.1031 s
+Run 15/25: Tour Length = 515.8504, Runtime = 0.1031 s
+Run 16/25: Tour Length = 484.3027, Runtime = 0.1024 s
+Run 17/25: Tour Length = 478.9497, Runtime = 0.1020 s
+Run 18/25: Tour Length = 468.6032, Runtime = 0.1086 s
+Run 19/25: Tour Length = 459.7503, Runtime = 0.1070 s
+Run 20/25: Tour Length = 476.8229, Runtime = 0.1057 s
+Run 21/25: Tour Length = 514.2214, Runtime = 0.1149 s
+Run 22/25: Tour Length = 490.9048, Runtime = 0.1029 s
+Run 23/25: Tour Length = 457.2017, Runtime = 0.1139 s
+Run 24/25: Tour Length = 474.1556, Runtime = 0.1137 s
+Run 25/25: Tour Length = 489.6335, Runtime = 0.1067 s
+
+Temperature = 15.00
+Run 1/25: Tour Length = 510.4005, Runtime = 0.1105 s
+Run 2/25: Tour Length = 495.7008, Runtime = 0.1058 s
+Run 3/25: Tour Length = 493.7697, Runtime = 0.1069 s
+Run 4/25: Tour Length = 497.4885, Runtime = 0.1057 s
+Run 5/25: Tour Length = 623.6163, Runtime = 0.1054 s
+Run 6/25: Tour Length = 490.3898, Runtime = 0.1037 s
+Run 7/25: Tour Length = 507.5457, Runtime = 0.1028 s
+Run 8/25: Tour Length = 502.6909, Runtime = 0.1031 s
+Run 9/25: Tour Length = 511.4067, Runtime = 0.1036 s
+Run 10/25: Tour Length = 505.0128, Runtime = 0.1049 s
+Run 11/25: Tour Length = 510.3648, Runtime = 0.1037 s
+Run 12/25: Tour Length = 487.5593, Runtime = 0.1130 s
+Run 13/25: Tour Length = 545.0997, Runtime = 0.1113 s
+Run 14/25: Tour Length = 502.3267, Runtime = 0.1036 s
+Run 15/25: Tour Length = 538.1558, Runtime = 0.1159 s
+Run 16/25: Tour Length = 498.2151, Runtime = 0.1157 s
+Run 17/25: Tour Length = 568.1321, Runtime = 0.1146 s
+Run 18/25: Tour Length = 508.6980, Runtime = 0.1168 s
+Run 19/25: Tour Length = 520.4230, Runtime = 0.1160 s
+Run 20/25: Tour Length = 501.2069, Runtime = 0.1062 s
+Run 21/25: Tour Length = 540.0669, Runtime = 0.1066 s
+Run 22/25: Tour Length = 512.0678, Runtime = 0.1052 s
+Run 23/25: Tour Length = 516.2341, Runtime = 0.1054 s
+Run 24/25: Tour Length = 515.1732, Runtime = 0.1075 s
+Run 25/25: Tour Length = 514.4449, Runtime = 0.1065 s
+
+Temperature = 20.00
+Run 1/25: Tour Length = 567.8368, Runtime = 0.1027 s
+Run 2/25: Tour Length = 607.9097, Runtime = 0.1026 s
+Run 3/25: Tour Length = 565.6536, Runtime = 0.1056 s
+Run 4/25: Tour Length = 589.9945, Runtime = 0.1067 s
+Run 5/25: Tour Length = 508.6384, Runtime = 0.1115 s
+Run 6/25: Tour Length = 514.1214, Runtime = 0.1149 s
+Run 7/25: Tour Length = 554.0956, Runtime = 0.1029 s
+Run 8/25: Tour Length = 560.0153, Runtime = 0.1111 s
+Run 9/25: Tour Length = 575.2392, Runtime = 0.1102 s
+Run 10/25: Tour Length = 590.3942, Runtime = 0.1077 s
+Run 11/25: Tour Length = 560.6289, Runtime = 0.1029 s
+Run 12/25: Tour Length = 503.4644, Runtime = 0.1050 s
+Run 13/25: Tour Length = 547.2727, Runtime = 0.1058 s
+Run 14/25: Tour Length = 523.0716, Runtime = 0.1160 s
+Run 15/25: Tour Length = 568.7713, Runtime = 0.1387 s
+Run 16/25: Tour Length = 518.3521, Runtime = 0.1145 s
+Run 17/25: Tour Length = 520.2831, Runtime = 0.1042 s
+Run 18/25: Tour Length = 526.9898, Runtime = 0.1118 s
+Run 19/25: Tour Length = 532.3053, Runtime = 0.1036 s
+Run 20/25: Tour Length = 513.9078, Runtime = 0.1029 s
+Run 21/25: Tour Length = 544.1040, Runtime = 0.1031 s
+Run 22/25: Tour Length = 521.7891, Runtime = 0.1038 s
+Run 23/25: Tour Length = 501.2992, Runtime = 0.1050 s
+Run 24/25: Tour Length = 561.4278, Runtime = 0.1074 s
+Run 25/25: Tour Length = 557.4549, Runtime = 0.1270 s
+ 
+==============================================
+Temperature Results
+==============================================
+    Temperature    MeanTourLength    SDTourLength    MeanRuntime    SDRuntime
+    ___________    ______________    ____________    ___________    _________
+
+         1             461.05           6.7289         0.10702      0.0049776
+         5             472.24           13.901         0.10563      0.0044622
+        10             490.08           19.303         0.10833      0.0077095
+        15             516.65           29.002         0.10802      0.0046881
+        20              545.4           29.688          0.1091      0.0084393
+
+
+Temperature Reduction Rate = 0.900
+Run 1/25: Tour Length = 454.8595, Runtime = 0.1025 s
+Run 2/25: Tour Length = 456.4669, Runtime = 0.1042 s
+Run 3/25: Tour Length = 466.2039, Runtime = 0.1041 s
+Run 4/25: Tour Length = 472.5430, Runtime = 0.1040 s
+Run 5/25: Tour Length = 453.9943, Runtime = 0.1034 s
+Run 6/25: Tour Length = 465.1537, Runtime = 0.1016 s
+Run 7/25: Tour Length = 455.7231, Runtime = 0.1018 s
+Run 8/25: Tour Length = 458.7854, Runtime = 0.1062 s
+Run 9/25: Tour Length = 456.4669, Runtime = 0.1088 s
+Run 10/25: Tour Length = 455.2820, Runtime = 0.1025 s
+Run 11/25: Tour Length = 454.2035, Runtime = 0.1022 s
+Run 12/25: Tour Length = 455.6033, Runtime = 0.1073 s
+Run 13/25: Tour Length = 455.2820, Runtime = 0.1083 s
+Run 14/25: Tour Length = 455.6033, Runtime = 0.1047 s
+Run 15/25: Tour Length = 453.2505, Runtime = 0.1044 s
+Run 16/25: Tour Length = 453.9943, Runtime = 0.1045 s
+Run 17/25: Tour Length = 464.5948, Runtime = 0.1111 s
+Run 18/25: Tour Length = 469.2615, Runtime = 0.1057 s
+Run 19/25: Tour Length = 473.0333, Runtime = 0.1035 s
+Run 20/25: Tour Length = 466.2039, Runtime = 0.1023 s
+Run 21/25: Tour Length = 453.2505, Runtime = 0.1022 s
+Run 22/25: Tour Length = 471.8356, Runtime = 0.1067 s
+Run 23/25: Tour Length = 453.8830, Runtime = 0.1145 s
+Run 24/25: Tour Length = 454.2035, Runtime = 0.1018 s
+Run 25/25: Tour Length = 455.6033, Runtime = 0.1002 s
+
+Temperature Reduction Rate = 0.950
+Run 1/25: Tour Length = 454.8595, Runtime = 0.1026 s
+Run 2/25: Tour Length = 461.5329, Runtime = 0.1022 s
+Run 3/25: Tour Length = 458.7854, Runtime = 0.1140 s
+Run 4/25: Tour Length = 467.0674, Runtime = 0.1002 s
+Run 5/25: Tour Length = 466.2039, Runtime = 0.1042 s
+Run 6/25: Tour Length = 472.5430, Runtime = 0.1106 s
+Run 7/25: Tour Length = 453.8830, Runtime = 0.1020 s
+Run 8/25: Tour Length = 458.7854, Runtime = 0.1027 s
+Run 9/25: Tour Length = 470.5066, Runtime = 0.1024 s
+Run 10/25: Tour Length = 453.2505, Runtime = 0.1016 s
+Run 11/25: Tour Length = 463.2149, Runtime = 0.1036 s
+Run 12/25: Tour Length = 472.5430, Runtime = 0.1029 s
+Run 13/25: Tour Length = 461.5329, Runtime = 0.1072 s
+Run 14/25: Tour Length = 461.5329, Runtime = 0.1077 s
+Run 15/25: Tour Length = 468.7155, Runtime = 0.1061 s
+Run 16/25: Tour Length = 455.7231, Runtime = 0.1074 s
+Run 17/25: Tour Length = 453.9943, Runtime = 0.1033 s
+Run 18/25: Tour Length = 467.0138, Runtime = 0.1010 s
+Run 19/25: Tour Length = 456.4669, Runtime = 0.1012 s
+Run 20/25: Tour Length = 467.0138, Runtime = 0.1087 s
+Run 21/25: Tour Length = 455.6033, Runtime = 0.1126 s
+Run 22/25: Tour Length = 484.9432, Runtime = 0.1077 s
+Run 23/25: Tour Length = 455.7231, Runtime = 0.1023 s
+Run 24/25: Tour Length = 466.2039, Runtime = 0.1040 s
+Run 25/25: Tour Length = 454.2035, Runtime = 0.1036 s
+
+Temperature Reduction Rate = 0.990
+Run 1/25: Tour Length = 504.8099, Runtime = 0.1028 s
+Run 2/25: Tour Length = 532.5736, Runtime = 0.1038 s
+Run 3/25: Tour Length = 465.0203, Runtime = 0.1036 s
+Run 4/25: Tour Length = 489.6859, Runtime = 0.1082 s
+Run 5/25: Tour Length = 498.4756, Runtime = 0.1066 s
+Run 6/25: Tour Length = 465.6928, Runtime = 0.1037 s
+Run 7/25: Tour Length = 594.2230, Runtime = 0.1151 s
+Run 8/25: Tour Length = 483.0920, Runtime = 0.1066 s
+Run 9/25: Tour Length = 468.2707, Runtime = 0.1012 s
+Run 10/25: Tour Length = 528.5867, Runtime = 0.1015 s
+Run 11/25: Tour Length = 510.0745, Runtime = 0.1029 s
+Run 12/25: Tour Length = 486.9439, Runtime = 0.1062 s
+Run 13/25: Tour Length = 491.9229, Runtime = 0.1018 s
+Run 14/25: Tour Length = 495.8438, Runtime = 0.1017 s
+Run 15/25: Tour Length = 481.8319, Runtime = 0.1074 s
+Run 16/25: Tour Length = 517.9892, Runtime = 0.1129 s
+Run 17/25: Tour Length = 483.1133, Runtime = 0.1040 s
+Run 18/25: Tour Length = 512.5326, Runtime = 0.1023 s
+Run 19/25: Tour Length = 476.1017, Runtime = 0.1031 s
+Run 20/25: Tour Length = 525.2367, Runtime = 0.1045 s
+Run 21/25: Tour Length = 464.6961, Runtime = 0.1035 s
+Run 22/25: Tour Length = 491.1675, Runtime = 0.1053 s
+Run 23/25: Tour Length = 501.1111, Runtime = 0.1077 s
+Run 24/25: Tour Length = 520.5265, Runtime = 0.1083 s
+Run 25/25: Tour Length = 498.4658, Runtime = 0.1036 s
+
+Temperature Reduction Rate = 0.999
+Run 1/25: Tour Length = 1049.3131, Runtime = 0.1045 s
+Run 2/25: Tour Length = 1022.0344, Runtime = 0.1017 s
+Run 3/25: Tour Length = 1008.8675, Runtime = 0.1024 s
+Run 4/25: Tour Length = 1092.4321, Runtime = 0.1018 s
+Run 5/25: Tour Length = 1048.7134, Runtime = 0.1014 s
+Run 6/25: Tour Length = 1098.7256, Runtime = 0.1040 s
+Run 7/25: Tour Length = 1094.0515, Runtime = 0.1057 s
+Run 8/25: Tour Length = 1068.2169, Runtime = 0.1036 s
+Run 9/25: Tour Length = 1058.1392, Runtime = 0.1055 s
+Run 10/25: Tour Length = 1053.0258, Runtime = 0.1020 s
+Run 11/25: Tour Length = 975.8522, Runtime = 0.1016 s
+Run 12/25: Tour Length = 1068.5631, Runtime = 0.1025 s
+Run 13/25: Tour Length = 1037.4943, Runtime = 0.1019 s
+Run 14/25: Tour Length = 1042.4853, Runtime = 0.1016 s
+Run 15/25: Tour Length = 1053.9629, Runtime = 0.1041 s
+Run 16/25: Tour Length = 1028.2894, Runtime = 0.1017 s
+Run 17/25: Tour Length = 1007.6666, Runtime = 0.1015 s
+Run 18/25: Tour Length = 1066.1382, Runtime = 0.1028 s
+Run 19/25: Tour Length = 1051.6859, Runtime = 0.1038 s
+Run 20/25: Tour Length = 1077.5168, Runtime = 0.1044 s
+Run 21/25: Tour Length = 1047.6832, Runtime = 0.1049 s
+Run 22/25: Tour Length = 1052.0985, Runtime = 0.1057 s
+Run 23/25: Tour Length = 1077.0835, Runtime = 0.1061 s
+Run 24/25: Tour Length = 1046.2983, Runtime = 0.1055 s
+Run 25/25: Tour Length = 1062.0220, Runtime = 0.1060 s
+ 
+==============================================
+Temperature Reduction Rate Results
+==============================================
+    TemperatureReductionRate    MeanTourLength    SDTourLength    MeanRuntime    SDRuntime
+    ________________________    ______________    ____________    ___________    _________
+
+               0.9                  459.41           6.8025         0.10474      0.0032912
+              0.95                  462.47           7.8083         0.10487      0.0037093
+              0.99                  499.52           28.124         0.10514      0.0034387
+             0.999                  1051.5           28.281         0.10347      0.0016793
+
+>> 
+>> 
