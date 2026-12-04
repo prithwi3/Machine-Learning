@@ -1,0 +1,7 @@
+,cluster_0,cluster_1,cluster_2,cluster_3,cluster_4,cluster_5
+true_WALKING,0,899,0,84,0,739
+true_WALKING_UPSTAIRS,0,1237,0,9,2,296
+true_WALKING_DOWNSTAIRS,0,310,0,214,0,882
+true_SITTING,1236,1,90,0,450,0
+true_STANDING,1343,0,0,0,563,0
+true_LAYING,53,5,1558,0,328,0

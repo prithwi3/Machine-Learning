@@ -1,0 +1,7 @@
+{
+  "PCA_components_m": 103,
+  "cumulative_variance": 0.9504959973675451,
+  "kmeans_accuracy_k6": 0.539858238663948,
+  "seed": 42,
+  "FAST_MODE": true
+}
