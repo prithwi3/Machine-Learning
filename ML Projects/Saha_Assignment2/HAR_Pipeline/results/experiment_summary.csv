@@ -1,0 +1,5 @@
+method,observations,input_features,output_dimensions,runtime_seconds,metric,metric_value
+PCA,10299,561,2,1.732473858,Cumulative variance explained,0.569774068
+Laplacian Score,10299,561,,8.536484431,Ranked features,561
+Kernel PCA - RBF,3000,561,2,1.072341672,Trustworthiness,0.870164148
+Kernel PCA - Polynomial,3000,561,2,1.517409268,Trustworthiness,0.877177216
